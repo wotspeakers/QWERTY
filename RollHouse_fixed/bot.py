@@ -1,4 +1,4 @@
-giyimport asyncio
+import asyncio
 from aiogram import Bot, Dispatcher
 from config import TOKEN
 from database import init_db
